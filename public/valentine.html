@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Valentine's Surprise</title>
+    <link rel="stylesheet" href="../styles/valentine.css">
+</head>
+<body>
+    <div class="valentine-container">
+        <!-- Screen 1: Order ID Validation -->
+        <section class="screen screen-1 active" id="screen-1">
+            <div class="screen-content">
+                <h1 class="main-title">A Special Message</h1>
+                <p class="subtitle">Enter your order ID to begin</p>
+                
+                <form id="validation-form" class="validation-form">
+                    <div class="form-group">
+                        <input 
+                            type="text" 
+                            id="order-id" 
+                            class="order-input" 
+                            placeholder="Enter order ID"
+                            autocomplete="off"
+                        >
+                        <button type="submit" class="btn btn-primary">Unlock</button>
+                    </div>
+                    <div id="validation-message" class="validation-message"></div>
+                </form>
+
+                <p class="hint-text">Check your order confirmation email for the ID</p>
+            </div>
+        </section>
+
+        <!-- Screen 2: Welcome -->
+        <section class="screen screen-2" id="screen-2">
+            <div class="screen-content">
+                <h2 class="screen-title">Happy Valentine's Day</h2>
+                <p class="screen-text">I have something special prepared just for you...</p>
+                
+                <div class="media-container">
+                    <img src="../public/assets/pink-roses-bouquet.gif" alt="Pink roses bouquet" class="media-image">
+                </div>
+
+                <div class="button-group">
+                    <button class="btn btn-secondary" onclick="previousScreen()">Back</button>
+                    <button class="btn btn-primary" onclick="nextScreen()">Continue</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Screen 3: Love Message -->
+        <section class="screen screen-3" id="screen-3">
+            <div class="screen-content">
+                <h2 class="screen-title">A Message for You</h2>
+                <p class="screen-text">
+                    Every moment with you is a treasure. Your smile brightens my darkest days, 
+                    and your love has transformed my life in ways I never imagined possible.
+                </p>
+                <p class="screen-text">
+                    You are my greatest blessing, my favorite adventure, and my forever home.
+                </p>
+
+                <div class="button-group">
+                    <button class="btn btn-secondary" onclick="previousScreen()">Back</button>
+                    <button class="btn btn-primary" onclick="nextScreen()">Next</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Screen 4: Promise -->
+        <section class="screen screen-4" id="screen-4">
+            <div class="screen-content">
+                <h2 class="screen-title">My Promise to You</h2>
+                <p class="screen-text">
+                    I promise to love you with all my heart, to support your dreams, 
+                    and to build a beautiful life together. Through every season, 
+                    you'll always be my first choice.
+                </p>
+
+                <div class="promise-list">
+                    <div class="promise-item">
+                        <span class="promise-icon">💝</span>
+                        <p>To cherish every moment</p>
+                    </div>
+                    <div class="promise-item">
+                        <span class="promise-icon">🌹</span>
+                        <p>To stand by your side</p>
+                    </div>
+                    <div class="promise-item">
+                        <span class="promise-icon">💕</span>
+                        <p>To love you endlessly</p>
+                    </div>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn btn-secondary" onclick="previousScreen()">Back</button>
+                    <button class="btn btn-primary" onclick="nextScreen()">Continue</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Screen 5: Curtain Opening -->
+        <section class="screen screen-5" id="screen-5">
+            <div class="screen-content">
+                <h2 class="screen-title">The Grand Reveal</h2>
+                <p class="screen-text">Get ready for something special...</p>
+
+                <div class="curtain-container">
+                    <div class="curtain curtain-left"></div>
+                    <div class="curtain curtain-right"></div>
+                    <img src="../public/assets/curtain-opening.gif" alt="Curtains opening" class="curtain-gif">
+                </div>
+
+                <div class="button-group">
+                    <button class="btn btn-secondary" onclick="previousScreen()">Back</button>
+                    <button class="btn btn-primary" onclick="nextScreen()">Reveal</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Screen 6: Video Reveal -->
+        <section class="screen screen-6" id="screen-6">
+            <div class="screen-content">
+                <h2 class="screen-title">Just for You</h2>
+                
+                <div class="video-container">
+                    <video id="surprise-video" controls>
+                        <source src="../public/assets/Nishchay.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <p class="video-note">A special message just for you</p>
+                </div>
+
+                <div class="button-group">
+                    <button class="btn btn-secondary" onclick="previousScreen()">Back</button>
+                    <button class="btn btn-primary" onclick="resetExperience()">Start Over</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress Indicator -->
+        <div class="progress-indicator">
+            <span class="progress-dot" data-screen="1"></span>
+            <span class="progress-dot" data-screen="2"></span>
+            <span class="progress-dot" data-screen="3"></span>
+            <span class="progress-dot" data-screen="4"></span>
+            <span class="progress-dot" data-screen="5"></span>
+            <span class="progress-dot" data-screen="6"></span>
+        </div>
+    </div>
+
+    <script src="../scripts/valentine.js"></script>
+</body>
+</html>
